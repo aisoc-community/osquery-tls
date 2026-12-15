@@ -9,5 +9,5 @@ FROM alpine:3.20
 RUN adduser -D -u 10001 app
 USER app
 COPY --from=build /out/osquery-tls /usr/local/bin/osquery-tls
-EXPOSE 8080
+EXPOSE 8007
 ENTRYPOINT ["/usr/local/bin/osquery-tls"]
